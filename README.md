@@ -2,6 +2,8 @@
 
 A simple command-line contact manager written in C. Contacts are stored locally in a plain-text file.
 
+This project was developed as a semester-end project.
+
 ## Features
 
 - Add a contact with a name, phone number, and email address
